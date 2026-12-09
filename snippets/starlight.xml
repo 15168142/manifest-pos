@@ -17,8 +17,8 @@
   <remove-project path="vendor/lineage" />
   <remove-project path="vendor/pixel/gms" />
 
-  <project path="bootable/recovery" name="bootable_recovery-pos" remote="168" />
-  <project path="build/make" name="build-pos" remote="168">
+  <project path="bootable/recovery" name="bootable_recovery-pos" groups="pdk" remote="168" />
+  <project path="build/make" name="build-pos" groups="pdk,sysui-studio" remote="168">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -26,12 +26,12 @@
     <linkfile src="target" dest="build/target" />
     <linkfile src="tools" dest="build/tools" />
   </project>
-  <project path="build/soong" name="build_soong-pos" remote="168" />
-  <project path="frameworks/base" name="frameworks_base-pos" remote="168" />
-  <project path="frameworks/native" name="frameworks_native-pos" remote="168" />
+  <project path="build/soong" name="build_soong-pos" groups="pdk,tradefed,sysui-studio" remote="168" />
+  <project path="frameworks/base" name="frameworks_base-pos" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="168" />
+  <project path="frameworks/native" name="frameworks_native-pos" groups="pdk,sysui-studio" remote="168" />
   <project path="packages/apps/DolbyAtmos" name="packages_apps_DolbyAtmos-pos" remote="168" />
-  <project path="packages/apps/Settings" name="packages_apps_Settings-pos" remote="168" />
-  <project path="system/sepolicy" name="system_sepolicy-pos" remote="168" />
+  <project path="packages/apps/Settings" name="packages_apps_Settings-pos" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="168" />
+  <project path="system/sepolicy" name="system_sepolicy-pos" groups="pdk" remote="168" />
   <project path="vendor/lineage" name="vendor_lineage-pos" remote="168" />
   <project path="vendor/starlight" name="vendor_tsukuyomi" remote="168" />
   <project path="vendor/pixel/gms" name="DistantConstellations/proprietary_vendor_pixel_gms-17" remote="gitlab" />
